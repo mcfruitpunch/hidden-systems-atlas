@@ -18,11 +18,12 @@
 - [ ] Mark records reviewed only after human review
 
 ## Milestone 2 — Coverage audit
-- [ ] Map geographic and language coverage
-- [ ] Identify duplication and gaps across existing projects
-- [ ] Add survivor-led and regional organizations
+- [x] Complete baseline geographic, language, topic, and format coverage audit (see [Coverage Audit](research-ecosystem/coverage-audit.md))
+- [ ] Verify and prioritize regional and specialist candidate organizations
+- [ ] Add survivor-led and regional organizations using safety and consent criteria
 - [ ] Add archives for labor, colonialism, state violence, environmental crime, and political corruption
 - [ ] Add public-interest datasets and source-document repositories
+- [ ] Revise schemas to capture geography, languages, methods, access, licenses, and verification dates
 
 ## Milestone 3 — Public site
 - [ ] Generate searchable pages from structured records
