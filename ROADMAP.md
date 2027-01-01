@@ -19,11 +19,12 @@
 
 ## Milestone 2 — Coverage audit
 - [x] Complete baseline geographic, language, topic, and format coverage audit (see [Coverage Audit](research-ecosystem/coverage-audit.md))
-- [ ] Verify and prioritize regional and specialist candidate organizations
+- [x] Add first 17 regional and specialist candidate records across journalism, environment, labor, forced-labor research, and missing-person identification (all remain unreviewed seeds)
+- [x] Revise organization schema for geography, languages, methods, access, licenses, verification dates, and limitations
+- [ ] Verify and prioritize regional and specialist candidate organizations; confirm links, current operations, governance, funding, corrections, and terms
 - [ ] Add survivor-led and regional organizations using safety and consent criteria
 - [ ] Add archives for labor, colonialism, state violence, environmental crime, and political corruption
 - [ ] Add public-interest datasets and source-document repositories
-- [ ] Revise schemas to capture geography, languages, methods, access, licenses, and verification dates
 
 ## Milestone 3 — Public site
 - [ ] Generate searchable pages from structured records
