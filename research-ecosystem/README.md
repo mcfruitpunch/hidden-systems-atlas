@@ -30,4 +30,4 @@ Map existing organizations, databases, archives, investigative collaborations, a
 | Human Rights Watch | Human-rights investigations | Report methods and source notes |
 | FIDH | Human-rights reporting and advocacy | Member and regional scope |
 
-This is a discovery list, not a ranking or endorsement. Access, coverage, APIs, licenses, and update schedules must be checked at the resource level. See `organizations.csv`.
+This is a discovery list, not a ranking or endorsement. Access, coverage, APIs, licenses, and update schedules must be checked at the resource level. See `organizations.csv` and the [coverage audit](coverage-audit.md). The directory includes explicit fields for geography, language, organization type, methods, audiences, access, reuse terms, verification date, and limitations. Unknown values are marked rather than inferred. All new entries remain seed records pending editorial review.
